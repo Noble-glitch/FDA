@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.env
+.env.local
+dist/
+build/
+uploads/recordings/*
+uploads/certificates/*
+!uploads/recordings/.gitkeep
+!uploads/certificates/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
+instance/
+__pycache__/
+*.pyc

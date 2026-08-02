@@ -1,0 +1,16 @@
+{
+  "name": "elementedge-platform",
+  "version": "1.0.0",
+  "description": "Element Edge EdTech Platform",
+  "private": true,
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "seed": "cd backend && npm run seed",
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
